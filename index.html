@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <!-- ================================================= -->
+    <!-- META -->
+    <!-- ================================================= -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+
+    <!-- ================================================= -->
+    <!-- TITLE -->
+    <!-- ================================================= -->
+
+    <title>Website Desa Rejoagung</title>
+
+
+    <!-- ================================================= -->
+    <!-- BOOTSTRAP -->
+    <!-- ================================================= -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+
+    <!-- ================================================= -->
+    <!-- STYLE UTAMA -->
+    <!-- ================================================= -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+
+    <!-- ================================================= -->
+    <!-- STYLE KHUSUS BACKGROUND HERO -->
+    <!-- ================================================= -->
+
+    <style>
+
+        /* =================================================
+           HERO BERANDA
+           ================================================= */
+
+        .hero {
+            min-height: 90vh;
+
+            background:
+                linear-gradient(
+                    rgba(0, 100, 0, 0.6),
+                    rgba(0, 100, 0, 0.6)
+                ),
+                url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1500&q=80");
+
+            background-size: cover;
+
+            background-position: center;
+
+            background-repeat: no-repeat;
+
+            color: #ffffff;
+
+            display: flex;
+
+            align-items: center;
+
+            text-align: center;
+        }
+
+        /* Konten Hero */
+
+        .hero .container {
+            position: relative;
+
+            z-index: 1;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+<!-- ================================================= -->
+<!-- NAVBAR -->
+<!-- ================================================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success shadow">
+
+    <div class="container">
+
+        <!-- ========================================= -->
+        <!-- NAMA DESA -->
+        <!-- ========================================= -->
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            Desa Rejoagung
+        </a>
+
+
+        <!-- ========================================= -->
+        <!-- TOMBOL MOBILE -->
+        <!-- ========================================= -->
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <!-- ========================================= -->
+        <!-- MENU NAVBAR -->
+        <!-- ========================================= -->
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+
+                <!-- ================================= -->
+                <!-- BERANDA DROPDOWN -->
+                <!-- ================================= -->
+
+                <li class="nav-item dropdown">
+
+                    <a
+                        class="nav-link dropdown-toggle active"
+                        href="#"
+                        id="berandaDropdown"
+                        role="button"
+                        data-bs-toggle="dropdown"
+                        aria-expanded="false">
+
+                        Beranda
+
+                    </a>
+
+
+                    <ul
+                        class="dropdown-menu"
+                        aria-labelledby="berandaDropdown">
+
+                        <li>
+                            <a
+                                class="dropdown-item"
+                                href="profil.html">
+
+                                Profil
+
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a
+                                class="dropdown-item"
+                                href="berita.html">
+
+                                Berita
+
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+
+                <!-- ================================= -->
+                <!-- PEMERINTAHAN -->
+                <!-- ================================= -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="pemerintahan.html">
+
+                        Pemerintahan
+
+                    </a>
+
+                </li>
+
+
+                <!-- ================================= -->
+                <!-- POTENSI DROPDOWN -->
+                <!-- ================================= -->
+
+                <li class="nav-item dropdown">
+
+                    <a
+                        class="nav-link dropdown-toggle"
+                        href="#"
+                        id="potensiDropdown"
+                        role="button"
+                        data-bs-toggle="dropdown"
+                        aria-expanded="false">
+
+                        Potensi
+
+                    </a>
+
+
+                    <ul
+                        class="dropdown-menu"
+                        aria-labelledby="potensiDropdown">
+
+                        <li>
+                            <a
+                                class="dropdown-item"
+                                href="potensi.html">
+
+                                Potensi
+
+                            </a>
+                        </li>
+
+
+                        <!-- Agenda -->
+
+                        <li>
+                            <a
+                                class="dropdown-item"
+                                href="agenda.html">
+
+                                Agenda
+
+                            </a>
+                        </li>
+
+
+                        <!-- Galeri -->
+
+                        <li>
+                            <a
+                                class="dropdown-item"
+                                href="galeri.html">
+
+                                Galeri
+
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+
+                <!-- ================================= -->
+                <!-- LAYANAN -->
+                <!-- ================================= -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="layanan.html">
+
+                        Layanan
+
+                    </a>
+
+                </li>
+
+
+                <!-- ================================= -->
+                <!-- KONTAK -->
+                <!-- ================================= -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="kontak.html">
+
+                        Kontak
+
+                    </a>
+
+                </li>
+
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+    <!-- ================================================= -->
+    <!-- HERO -->
+    <!-- ================================================= -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <h1 class="display-4 fw-bold">
+
+                Selamat Datang di Website Desa Rejoagung
+
+            </h1>
+
+
+            <p class="lead">
+
+                Kecamatan Ngoro • Kabupaten Jombang
+
+            </p>
+
+
+            <!-- Tombol Jelajahi Desa -->
+
+            <a
+                href="profil.html"
+                class="btn btn-warning btn-lg mt-3">
+
+                Jelajahi Desa
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="container py-5">
+
+        <h2 class="section-title text-center">
+
+            Historis Desa
+
+        </h2>
+
+
+        <p class="text-center">
+
+            Desa Rejoagung merupakan salah satu desa yang berada
+            di Kecamatan Ngoro, Kabupaten Jombang, Provinsi Jawa Timur.
+
+            Desa ini memiliki berbagai potensi di bidang pertanian,
+            perikanan, UMKM, serta kehidupan masyarakat yang menjunjung
+            tinggi nilai gotong royong.
+
+        </p>
+
+    </section>
+\
+    <!-- ================================================= -->
+    <!-- INFORMASI DESA -->
+    <!-- ================================================= -->
+
+    <section class="container py-5">
+
+        <h2 class="section-title text-center">
+
+            Informasi Desa
+
+        </h2>
+
+        <div class="row g-4">
+
+
+            <!-- Berita -->
+
+            <div class="col-md-6">
+
+                <div class="card shadow-sm h-100">
+
+                    <div class="card-body">
+
+                        <h5>
+                            Berita Terbaru
+                        </h5>
+
+                        <p>
+
+                            Nantinya berita kegiatan desa akan
+                            ditampilkan pada bagian ini.
+
+                        </p>
+
+
+                        <a href="berita.html" class="btn btn-success">
+                            Lihat Berita
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Agenda -->
+
+            <div class="col-md-6">
+
+                <div class="card shadow-sm h-100">
+
+                    <div class="card-body">
+
+                        <h5>
+                            Agenda Desa
+                        </h5>
+
+                        <p>
+
+                            Jadwal kegiatan masyarakat, posyandu,
+                            musyawarah, dan acara lainnya akan
+                            tersedia di sini.
+
+                        </p>
+
+
+                        <a href="agenda.html" class="btn btn-success">
+                            Lihat Agenda
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- FOOTER -->
+    <!-- ================================================= -->
+
+    <footer class="text-center">
+
+    <div class="container">
+
+        <h2>Kontak Desa</h2>
+
+                <!-- Tombol Hubungi Kami -->
+        <a href="kontak.html" class="btn btn-warning">
+            Hubungi Kami
+        </a>
+
+
+        <p>
+            Desa Rejoagung<br>
+            Kecamatan Ngoro, Kabupaten Jombang<br>
+            Provinsi Jawa Timur
+        </p>
+
+
+        <!-- =================================
+             5 LOGO
+        ================================== -->
+
+        <div class="footer-logos">
+
+            <!-- Logo 1 -->
+            <img
+                src="assets/lppm.jpg"
+                alt="Logo 1"
+                class="footer-logo">
+
+            <!-- Logo 2 -->
+            <img
+                src="assets/diktisaintek.jpg"
+                alt="Logo 2"
+                class="footer-logo">
+
+            <!-- Logo 3 -->
+            <img
+                src="assets/dinas.jpg"
+                alt="Logo 3"
+                class="footer-logo">
+
+            <!-- Logo 4 -->
+            <img
+                src="assets/kkn.jpg"
+                alt="Logo 4"
+                class="footer-logo">
+
+            <!-- Logo 5 -->
+            <img
+                src="assets/unwaha.jpg"
+                alt="Logo 5"
+                class="footer-logo">
+
+        </div>
+
+
+        <!-- Copyright -->
+
+        <p class="mt-4 mb-1">
+            © 2026 Website Desa Rejoagung | KKN Universitas KH. A. Wahab Hasbullah
+        </p>
+
+    </div>
+
+</footer>
+
+
+    <!-- ================================================= -->
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <!-- ================================================= -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- Firebase -->
+
+    <script
+        type="module"
+        src="js/firebase.js">
+    </script>
+
+
+</body>
+
+</html>

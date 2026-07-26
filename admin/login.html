@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Admin - Website Desa Rejoagung</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #198754, #0d6efd);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-card {
+            width: 420px;
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .login-header {
+            background: #198754;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .login-header h3 {
+            margin-top: 10px;
+        }
+
+        .btn-login {
+            width: 100%;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card shadow-lg login-card">
+
+        <div class="login-header">
+
+            <i class="bi bi-building fs-1"></i>
+
+            <h3>Admin Desa Rejoagung</h3>
+
+            <p class="mb-0">
+                Kecamatan Ngoro • Kabupaten Jombang
+            </p>
+
+        </div>
+
+        <div class="card-body p-4">
+
+            <form action="dashboard.html">
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Email
+                    </label>
+
+                    <div class="input-group">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-envelope"></i>
+                        </span>
+
+                        <input type="email"
+                            class="form-control"
+                            placeholder="Masukkan email"
+                            required>
+
+                    </div>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Password
+                    </label>
+
+                    <div class="input-group">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-lock"></i>
+                        </span>
+
+                        <input type="password"
+                            class="form-control"
+                            placeholder="Masukkan password"
+                            required>
+
+                    </div>
+
+                </div>
+
+                <button class="btn btn-success btn-login">
+
+                    <i class="bi bi-box-arrow-in-right"></i>
+                    Login
+
+                </button>
+
+            </form>
+
+            <hr>
+
+            <div class="text-center">
+
+                <a href="../index.html" class="btn btn-outline-secondary">
+
+                    <i class="bi bi-arrow-left"></i>
+                    Kembali ke Website
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+
+            <small>
+                © 2026 Website Desa Rejoagung
+            </small>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

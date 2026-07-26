@@ -1,0 +1,1045 @@
+/* =========================================================
+   STYLE.CSS
+   WEBSITE DESA REJOAGUNG
+   ========================================================= */
+
+
+/* =========================================================
+   1. GLOBAL
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   2. NAVBAR
+   ========================================================= */
+
+.navbar {
+    min-height: 70px;
+    background-color: #198754 !important;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.navbar-brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff !important;
+    white-space: nowrap;
+}
+
+.navbar-brand:hover {
+    color: #e9f7ef !important;
+}
+
+
+/* Menu Navbar */
+
+.navbar-nav {
+    align-items: center;
+    gap: 4px;
+}
+
+.navbar-nav .nav-item {
+    position: relative;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.95) !important;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 9px 14px !important;
+    border-radius: 6px;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+
+/* Hover Menu */
+
+.navbar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff !important;
+}
+
+
+/* Menu Aktif */
+
+.navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.20);
+    color: #ffffff !important;
+    font-weight: bold;
+}
+
+
+/* Tombol Navbar Mobile */
+
+.navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    padding: 6px 9px;
+}
+
+.navbar-toggler:focus {
+    box-shadow:
+        0 0 0 0.2rem
+        rgba(255, 255, 255, 0.25);
+}
+
+
+/* =========================================================
+   3. DROPDOWN NAVBAR
+   BERANDA & POTENSI
+   ========================================================= */
+
+
+/* Kotak Dropdown */
+
+.navbar .dropdown-menu {
+    min-width: 160px;
+    padding: 6px;
+    margin-top: 8px !important;
+
+    background-color: #ffffff !important;
+
+    border: none;
+    border-radius: 8px;
+
+    box-shadow:
+        0 8px 20px
+        rgba(0, 0, 0, 0.15);
+}
+
+
+/* Item Dropdown */
+
+.navbar .dropdown-menu .dropdown-item {
+    display: block;
+    width: 100%;
+
+    padding: 8px 12px;
+    margin-bottom: 2px;
+
+    background-color: #ffffff !important;
+    color: #212529 !important;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease;
+}
+
+
+/* Item Dropdown Terakhir */
+
+.navbar .dropdown-menu .dropdown-item:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Hover Dropdown */
+
+.navbar .dropdown-menu .dropdown-item:hover,
+.navbar .dropdown-menu .dropdown-item:focus {
+    background-color: #198754 !important;
+    color: #ffffff !important;
+}
+
+
+/* Dropdown Item Aktif */
+
+.navbar .dropdown-menu .dropdown-item.active {
+    background-color: #198754 !important;
+    color: #ffffff !important;
+}
+
+
+/* Panah Dropdown */
+
+.navbar .nav-link.dropdown-toggle::after {
+    margin-left: 6px;
+    vertical-align: middle;
+}
+
+
+/* Saat Dropdown Dibuka
+   Tidak mengubah warna menjadi hijau */
+
+.navbar .nav-item.dropdown.show > .nav-link,
+.navbar .nav-item.dropdown > .nav-link.show {
+    background-color: transparent !important;
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   4. HERO
+   ========================================================= */
+
+.hero {
+    background-color: #198754;
+    color: #ffffff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 0;
+
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* Hero dengan Gambar */
+
+.hero-image {
+    position: relative;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #ffffff;
+
+    padding: 100px 20px;
+
+    text-align: center;
+}
+
+
+/* Overlay Hero */
+
+.hero-image::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        rgba(0, 80, 50, 0.75);
+}
+
+
+/* Konten Hero */
+
+.hero-image .container {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================================================
+   5. JUDUL SECTION
+   ========================================================= */
+
+.section-title {
+    color: #198754;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.section-title::after {
+    content: "";
+
+    display: block;
+
+    width: 60px;
+    height: 3px;
+
+    background-color: #198754;
+
+    margin: 10px auto 0;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   6. CARD
+   ========================================================= */
+
+.card {
+    border: none;
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    background-color: #ffffff;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(0, 0, 0, 0.12) !important;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-title {
+    color: #198754;
+    font-weight: bold;
+}
+
+.card h4,
+.card h5 {
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   7. GAMBAR CARD
+   ========================================================= */
+
+.card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card img {
+    max-width: 100%;
+}
+
+
+/* ========================================= */
+/* TOMBOL HIJAU */
+/* ========================================= */
+
+.btn-success,
+.btn-success:link,
+.btn-success:visited {
+    background-color: #198754 !important;
+    border: 1px solid #198754 !important;
+    color: #ffffff !important;
+    font-weight: bold !important;
+    text-decoration: none !important;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    background-color: #146c43 !important;
+    border-color: #146c43 !important;
+    color: #ffffff !important;
+}
+
+.btn-success:active {
+    background-color: #0f5132 !important;
+    border-color: #0f5132 !important;
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   9. TOMBOL DETAIL
+   ========================================================= */
+
+.btn-detail {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 120px;
+    min-height: 42px;
+
+    padding: 9px 18px;
+
+    background-color: #198754;
+    border: 1px solid #198754;
+
+    border-radius: 6px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    text-align: center;
+    white-space: nowrap;
+
+    transition: 0.3s;
+}
+
+.btn-detail:hover {
+    background-color: #146c43;
+    border-color: #146c43;
+
+    color: #ffffff;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   10. TOMBOL LAYANAN
+   ========================================================= */
+
+.btn-layanan {
+    background-color: #3dcc89 !important;
+    color: #000000 !important;
+
+    border: none;
+
+    border-radius: 6px;
+
+    padding: 9px 18px;
+
+    font-weight: 500;
+
+    text-decoration: none;
+
+    display: inline-block;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease;
+}
+
+.btn-layanan:hover {
+    background-color: #2fb978 !important;
+    color: #000000 !important;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   11. POTENSI
+   ========================================================= */
+
+.potensi-card {
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.potensi-card .card-body {
+    display: flex;
+    flex-direction: column;
+
+    flex-grow: 1;
+}
+
+.potensi-card .btn-detail {
+    margin-top: auto;
+}
+
+
+/* =========================================================
+   12. AGENDA
+   ========================================================= */
+
+.agenda-card {
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.agenda-date {
+    color: #198754;
+
+    font-weight: bold;
+
+    font-size: 14px;
+}
+
+.agenda-card .btn-detail {
+    margin-top: auto;
+}
+
+
+/* =========================================================
+   13. GALERI
+   ========================================================= */
+
+.gallery-card {
+    overflow: hidden;
+
+    border-radius: 10px;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.4s ease;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* =========================================================
+   14. PEMERINTAHAN
+   ========================================================= */
+
+.pemerintahan-card {
+    height: 100%;
+
+    text-align: center;
+}
+
+.pemerintahan-card img {
+    width: 120px;
+    height: 120px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   15. LAYANAN
+   ========================================================= */
+
+.layanan-card {
+    height: 100%;
+
+    text-align: center;
+
+    padding: 10px;
+}
+
+.layanan-icon {
+    font-size: 45px;
+
+    margin-bottom: 15px;
+}
+
+.layanan-card h5 {
+    color: #198754;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================================
+   16. KONTAK
+   ========================================================= */
+
+.contact-card {
+    height: 100%;
+
+    border-radius: 10px;
+}
+
+.contact-item {
+    padding: 10px 0;
+}
+
+.contact-item strong {
+    color: #198754;
+}
+
+.contact-item p {
+    margin-bottom: 5px;
+}
+
+
+/* =========================================================
+   17. FORM
+   ========================================================= */
+
+.form-control {
+    border-radius: 6px;
+
+    border: 1px solid #ced4da;
+
+    padding: 10px 12px;
+}
+
+.form-control:focus {
+    border-color: #198754;
+
+    box-shadow:
+        0 0 0 0.2rem
+        rgba(25, 135, 84, 0.15);
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+
+/* =========================================================
+   18. GOOGLE MAPS
+   ========================================================= */
+
+.map-container {
+    width: 100%;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 0, 0, 0.10);
+}
+
+.map-container iframe {
+    width: 100%;
+
+    min-height: 400px;
+
+    border: 0;
+}
+
+
+/* =========================================================
+   19. TABEL
+   ========================================================= */
+
+.table {
+    background-color: #ffffff;
+
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #198754;
+
+    color: #ffffff;
+
+    font-weight: bold;
+}
+
+.table-bordered {
+    border-color: #dee2e6;
+}
+
+
+/* =========================================================
+   20. LIST GROUP
+   ========================================================= */
+
+.list-group-item {
+    padding: 12px 16px;
+
+    border-color: #e9ecef;
+}
+
+.list-group-item:hover {
+    background-color: #f1f8f4;
+}
+
+
+/* =========================================================
+   21. FOOTER
+   ========================================================= */
+
+footer {
+    background-color: #198754;
+
+    color: #ffffff;
+
+    padding: 25px 0;
+
+    margin-top: 50px;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+footer small {
+    opacity: 0.9;
+}
+
+
+/* =========================================================
+   22. BACKGROUND SECTION
+   ========================================================= */
+
+.bg-light {
+    background-color: #f1f3f5 !important;
+}
+
+
+/* =========================================================
+   23. LINK
+   ========================================================= */
+
+a {
+    transition: 0.3s;
+}
+
+a:not(.nav-link):not(.dropdown-item):not(.navbar-brand) {
+    color: #198754;
+}
+
+a:not(.nav-link):not(.dropdown-item):not(.navbar-brand):hover {
+    color: #146c43;
+}
+
+
+/* =========================================================
+   24. NAVBAR MOBILE / TABLET
+   ========================================================= */
+
+@media (max-width: 991.98px) {
+
+    /* Navbar Menu */
+
+    #navbarNav .navbar-nav {
+        width: 100% !important;
+
+        display: flex !important;
+
+        flex-direction: column !important;
+
+        align-items: stretch !important;
+
+        margin-top: 10px;
+
+        gap: 2px;
+    }
+
+
+    /* Setiap Item Menu */
+
+    #navbarNav .navbar-nav .nav-item {
+        width: 100% !important;
+
+        display: block !important;
+    }
+
+
+    /* Link Menu */
+
+    #navbarNav .navbar-nav .nav-item > .nav-link {
+        display: block !important;
+
+        width: 100% !important;
+
+        box-sizing: border-box !important;
+
+        padding: 8px 10px !important;
+
+        margin: 2px 0;
+
+        border-radius: 4px;
+    }
+
+
+    /* Menu Aktif */
+
+    #navbarNav .navbar-nav .nav-item > .nav-link.active {
+        display: block !important;
+
+        width: 100% !important;
+
+        box-sizing: border-box !important;
+
+        background-color:
+            rgba(255, 255, 255, 0.25) !important;
+
+        color: #ffffff !important;
+
+        border-radius: 4px;
+    }
+
+
+    /* Dropdown Mobile */
+
+    .navbar .dropdown-menu {
+        width: 100%;
+
+        margin-top: 2px !important;
+
+        box-shadow: none;
+
+        border-radius: 6px;
+    }
+
+
+    /* Dropdown Item Mobile */
+
+    .navbar .dropdown-menu .dropdown-item {
+        width: 100%;
+
+        padding: 8px 12px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+
+/* =========================================================
+   25. RESPONSIVE HP
+   ========================================================= */
+
+@media (max-width: 767.98px) {
+
+    .navbar {
+        min-height: 65px;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+
+    /* Hero Image */
+
+    .hero-image {
+        padding: 70px 15px;
+    }
+
+
+    /* Section */
+
+    .section-title {
+        font-size: 25px;
+    }
+
+
+    /* Card */
+
+    .card-body {
+        padding: 20px;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+
+
+    /* Galeri */
+
+    .gallery-card img {
+        height: 200px;
+    }
+
+
+    /* Maps */
+
+    .map-container iframe {
+        min-height: 300px;
+    }
+}
+
+
+/* =========================================================
+   26. RESPONSIVE HP KECIL
+   ========================================================= */
+
+@media (max-width: 575.98px) {
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+
+    /* Hero */
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+
+    /* Section */
+
+    .section-title {
+        font-size: 23px;
+    }
+
+
+    /* Tombol Detail */
+
+    .btn-detail {
+        width: 100%;
+
+        min-width: auto;
+    }
+
+
+    /* Gambar Card */
+
+    .card-img-top {
+        height: 180px;
+    }
+}
+
+
+/* =========================================================
+   27. ANIMASI
+   ========================================================= */
+
+.fade-in {
+    animation:
+        fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =========================================================
+   28. UTILITY
+   ========================================================= */
+
+.text-success {
+    color: #198754 !important;
+}
+
+.bg-success {
+    background-color: #198754 !important;
+}
+
+.border-success {
+    border-color: #198754 !important;
+}
+
+.navbar-nav .nav-link   {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    opacity: 1 !important;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+}
+/* ================================
+   LOGO FOOTER
+================================ */
+
+.footer-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.footer-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 3px;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.footer-logo:hover {
+    transform: scale(1.1);
+}
+
+/* Tampilan HP */
+@media (max-width: 576px) {
+
+    .footer-logos {
+        gap: 8px;
+    }
+
+    .footer-logo {
+        width: 38px;
+        height: 38px;
+        padding: 2px;
+    }
+
+}
+/* =========================================================
+   SELESAI
+   ========================================================= */

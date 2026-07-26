@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin - Desa Rejoagung</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f5f6fa;
+        }
+
+        .sidebar {
+            min-height: 100vh;
+            background: #198754;
+        }
+
+        .sidebar h3 {
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+        }
+
+        .sidebar a:hover,
+        .sidebar .active {
+            background: #157347;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .card-dashboard {
+            border: none;
+            border-radius: 12px;
+            transition: .3s;
+        }
+
+        .card-dashboard:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon {
+            font-size: 40px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container-fluid">
+
+<div class="row">
+
+    <!-- Sidebar -->
+    <div class="col-lg-2 sidebar">
+
+        <h3>Admin Desa</h3>
+
+        <a href="dashboard.html" class="active">🏠 Dashboard</a>
+        <a href="berita.html">📰 Berita</a>
+        <a href="galeri.html">🖼 Galeri</a>
+        <a href="agenda.html">📅 Agenda</a>
+        <a href="layanan.html">📄 Layanan</a>
+        <a href="pesan.html">📩 Pesan</a>
+        <a href="../index.html">🌐 Lihat Website</a>
+        <a href="login.html">🚪 Logout</a>
+
+    </div>
+
+    <!-- Content -->
+    <div class="col-lg-10 content">
+
+        <h2 class="mb-4">
+            Dashboard Admin
+        </h2>
+
+        <p class="text-muted">
+            Selamat datang di Dashboard Website Desa Rejoagung.
+        </p>
+
+        <!-- Statistik -->
+        <div class="row">
+
+            <div class="col-md-3 mb-4">
+
+                <div class="card card-dashboard shadow">
+
+                    <div class="card-body text-center">
+
+                        <div class="icon">
+                            📰
+                        </div>
+
+                        <h3>12</h3>
+
+                        <p>Berita</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3 mb-4">
+
+                <div class="card card-dashboard shadow">
+
+                    <div class="card-body text-center">
+
+                        <div class="icon">
+                            🖼
+                        </div>
+
+                        <h3>35</h3>
+
+                        <p>Galeri</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3 mb-4">
+
+                <div class="card card-dashboard shadow">
+
+                    <div class="card-body text-center">
+
+                        <div class="icon">
+                            📅
+                        </div>
+
+                        <h3>8</h3>
+
+                        <p>Agenda</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3 mb-4">
+
+                <div class="card card-dashboard shadow">
+
+                    <div class="card-body text-center">
+
+                        <div class="icon">
+                            📩
+                        </div>
+
+                        <h3>5</h3>
+
+                        <p>Pesan</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Aktivitas -->
+        <div class="card shadow mb-4">
+
+            <div class="card-header bg-success text-white">
+                Aktivitas Terbaru
+            </div>
+
+            <div class="card-body">
+
+                <table class="table table-striped">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Tanggal</th>
+                            <th>Aktivitas</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>20 Juli 2026</td>
+
+                            <td>
+                                Admin menambahkan berita "Musyawarah Desa".
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>19 Juli 2026</td>
+
+                            <td>
+                                Admin mengunggah 5 foto ke Galeri.
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>18 Juli 2026</td>
+
+                            <td>
+                                Admin memperbarui Agenda Desa.
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <!-- Shortcut -->
+        <div class="row">
+
+            <div class="col-md-3 mb-3">
+
+                <a href="berita.html"
+                   class="btn btn-success w-100 py-3">
+
+                    Tambah Berita
+
+                </a>
+
+            </div>
+
+            <div class="col-md-3 mb-3">
+
+                <a href="galeri.html"
+                   class="btn btn-primary w-100 py-3">
+
+                    Upload Galeri
+
+                </a>
+
+            </div>
+
+            <div class="col-md-3 mb-3">
+
+                <a href="agenda.html"
+                   class="btn btn-warning w-100 py-3">
+
+                    Kelola Agenda
+
+                </a>
+
+            </div>
+
+            <div class="col-md-3 mb-3">
+
+                <a href="../index.html"
+                   class="btn btn-dark w-100 py-3">
+
+                    Lihat Website
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

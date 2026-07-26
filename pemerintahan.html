@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pemerintahan Desa Rejoagung</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .hero-page {
+            background:
+                linear-gradient(rgba(0, 80, 50, 0.80), rgba(0, 80, 50, 0.80)),
+                url("assets/pemerintahan.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+        }
+
+        .government-card {
+            border: none;
+            transition: 0.3s;
+        }
+
+        .government-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .government-card img {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- ================================================= -->
+<!-- NAVBAR -->
+<!-- ================================================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success shadow">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            Desa Rejoagung
+        </a>
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <!-- BERANDA -->
+
+                <li class="nav-item dropdown">
+
+                    <a
+                        class="nav-link dropdown-toggle"
+                        href="#"
+                        data-bs-toggle="dropdown">
+
+                        Beranda
+
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <li>
+                            <a class="dropdown-item" href="index.html">
+                                Beranda
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="profil.html">
+                                Profil
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <!-- PEMERINTAHAN -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link active"
+                        href="pemerintahan.html">
+
+                        Pemerintahan
+
+                    </a>
+
+                </li>
+
+                <!-- POTENSI -->
+
+                <li class="nav-item dropdown">
+
+                    <a
+                        class="nav-link dropdown-toggle"
+                        href="#"
+                        data-bs-toggle="dropdown">
+
+                        Potensi
+
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <li>
+                            <a class="dropdown-item" href="potensi.html">
+                                Potensi 
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="agenda.html">
+                                Agenda
+                            </a>
+                        </li>
+                        
+                    </ul>
+
+                </li>
+
+                <!-- LAYANAN -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="layanan.html">
+
+                        Layanan
+
+                    </a>
+
+                </li>
+
+                <!-- KONTAK -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="kontak.html">
+
+                        Kontak
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<style>
+    /* ============================= */
+    /* HERO PEMERINTAHAN */
+    /* ============================= */
+
+    .hero {
+        min-height: 70vh;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background:
+            linear-gradient(
+                rgba(0, 70, 45, 0.85),
+                rgba(0, 70, 45, 0.85)
+            ),
+            url("assets/pemerintahan.jpg");
+
+        background-size: cover;
+        background-position: center;
+
+        color: white;
+    }
+
+    .hero h1 {
+        font-weight: bold;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+</style>
+
+<!-- ================================================= -->
+<!-- HERO -->
+<!-- ================================================= -->
+
+<section class="hero-page text-center">
+
+    <div class="container">
+
+        <h1 class="display-4 fw-bold">
+            Pemerintahan Desa Rejoagung
+        </h1>
+
+        <p class="lead">
+            Struktur Pemerintahan Desa Rejoagung,
+            Kecamatan Ngoro, Kabupaten Jombang.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================================================= -->
+<!-- STRUKTUR PEMERINTAHAN -->
+<!-- ================================================= -->
+
+<section class="container py-5">
+
+    <h2 class="section-title text-center mb-5">
+        Struktur Pemerintahan Desa
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="card government-card shadow h-100 text-center">
+
+                <div class="card-body">
+
+                    <img
+                        src="assets/kades.png"
+                        class="rounded-circle mb-3"
+                        alt="Kepala Desa">
+
+                    <h5>Kepala Desa</h5>
+
+                    <p class="text-muted">
+                        H. Ahmad Hasani, S.E.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-md-4">
+
+            <div class="card government-card shadow h-100 text-center">
+
+                <div class="card-body">
+
+                    <img
+                        src="assets/sekdes.png"
+                        class="rounded-circle mb-3"
+                        alt="Sekretaris Desa">
+
+                    <h5>Sekretaris Desa</h5>
+
+                    <p class="text-muted">
+                        Siti Fatimah
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-md-4">
+
+            <div class="card government-card shadow h-100 text-center">
+
+                <div class="card-body">
+
+                    <img
+                        src="assets/kaur.png"
+                        class="rounded-circle mb-3"
+                        alt="Kaur Umum">
+
+                    <h5>Wakil Masyarakat</h5>
+
+                    <p class="text-muted">
+                        M. Ali Imron, S.Sos
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================================================= -->
+<!-- TUGAS -->
+<!-- ================================================= -->
+
+<section class="bg-light py-5">
+
+    <div class="container">
+
+        <h2 class="section-title text-center mb-5">
+            Tugas Pemerintah Desa
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+
+                <div class="card shadow h-100">
+
+                    <div class="card-body">
+
+                        <ul class="list-group list-group-flush">
+
+                            <li class="list-group-item">
+                                Menyelenggarakan pemerintahan desa.
+                            </li>
+
+                            <li class="list-group-item">
+                                Melaksanakan pembangunan desa.
+                            </li>
+
+                            <li class="list-group-item">
+                                Melaksanakan pembinaan kemasyarakatan.
+                            </li>
+
+                            <li class="list-group-item">
+                                Melaksanakan pemberdayaan masyarakat.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6">
+
+                <div class="card shadow h-100">
+
+                    <div class="card-body">
+
+                        <h5 class="text-success">
+                            Pelayanan Pemerintah Desa
+                        </h5>
+
+                        <p>
+                            Pemerintah Desa Rejoagung berkomitmen
+                            memberikan pelayanan yang cepat,
+                            transparan, dan profesional kepada
+                            seluruh masyarakat.
+                        </p>
+
+                        <a href="layanan.html" class="btn btn-success btn-layanan">
+                            Lihat Layanan Desa
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="text-center">
+
+    <div class="container">
+
+        <p class="mb-1">
+            © 2026 Website Desa Rejoagung
+        </p>
+
+        <small>
+            Kecamatan Ngoro • Kabupaten Jombang
+        </small>
+
+    </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/main.js"></script>
+
+<script type="module" src="js/firebase.js"></script>
+
+</body>
+
+</html>

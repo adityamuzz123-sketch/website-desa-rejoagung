@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Kontak - Desa Rejoagung</title>
+
+
+    <!-- ========================================= -->
+    <!-- BOOTSTRAP 5 -->
+    <!-- ========================================= -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+
+    <!-- ========================================= -->
+    <!-- CSS WEBSITE -->
+    <!-- ========================================= -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+
+    <style>
+
+        /* ========================================= */
+        /* BODY */
+        /* ========================================= */
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+        }
+
+
+        /* ========================================= */
+        /* NAVBAR */
+        /* ========================================= */
+
+        .navbar {
+            min-height: 70px;
+        }
+
+
+        /* ========================================= */
+        /* DROPDOWN */
+        /* ========================================= */
+
+        .dropdown-menu {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .dropdown-item {
+            padding: 9px 18px;
+        }
+
+        .dropdown-item:hover {
+            background-color: #198754;
+            color: white;
+        }
+
+
+        /* ========================================= */
+        /* HERO */
+        /* ========================================= */
+
+        .hero {
+            background:
+                linear-gradient(
+                    rgba(0, 70, 45, 0.88),
+                    rgba(0, 70, 45, 0.88)
+                ),
+                url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=80");
+
+            background-size: cover;
+            background-position: center;
+
+            min-height: 55vh;
+
+            display: flex;
+            align-items: center;
+
+            color: white;
+            text-align: center;
+        }
+
+
+        /* ========================================= */
+        /* SECTION TITLE */
+        /* ========================================= */
+
+        .section-title {
+            color: #198754;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+
+        /* ========================================= */
+        /* CARD */
+        /* ========================================= */
+
+        .card {
+            border: none;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow:
+                0 10px 25px
+                rgba(0, 0, 0, 0.12) !important;
+        }
+
+
+        /* ========================================= */
+        /* INFORMASI KONTAK */
+        /* ========================================= */
+
+        .contact-item {
+            padding: 10px 0;
+        }
+
+        .contact-item strong {
+            color: #198754;
+        }
+
+
+        /* ========================================= */
+        /* FORM */
+        /* ========================================= */
+
+        .form-control {
+            border-radius: 8px;
+            padding: 12px 15px;
+        }
+
+        .form-control:focus {
+            border-color: #198754;
+            box-shadow:
+                0 0 0 0.2rem
+                rgba(25, 135, 84, 0.15);
+        }
+
+
+        /* ========================================= */
+        /* TOMBOL KIRIM */
+        /* ========================================= */
+
+        .btn-success {
+            background-color: #198754;
+            border-color: #198754;
+            border-radius: 8px;
+            padding: 12px;
+            font-weight: bold;
+        }
+
+        .btn-success:hover {
+            background-color: #146c43;
+            border-color: #146c43;
+        }
+
+
+        /* ========================================= */
+        /* MAPS */
+        /* ========================================= */
+
+        iframe {
+            border: 0;
+            border-radius: 12px;
+        }
+
+
+        /* ========================================= */
+        /* FOOTER */
+        /* ========================================= */
+
+        footer {
+            background-color: #198754;
+            color: white;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+
+        /* ========================================= */
+        /* TOMBOL KEMBALI KE ATAS */
+        /* ========================================= */
+
+        #backToTop {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+
+            width: 55px;
+            height: 55px;
+
+            border: none;
+            border-radius: 50%;
+
+            background-color: #198754;
+            color: white;
+
+            font-size: 24px;
+
+            display: none;
+
+            z-index: 999;
+        }
+
+        #backToTop:hover {
+            background-color: #146c43;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================================= -->
+    <!-- NAVBAR -->
+    <!-- ========================================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow">
+
+        <div class="container">
+
+
+            <!-- NAMA DESA -->
+
+            <a
+                class="navbar-brand fw-bold"
+                href="index.html">
+
+                Desa Rejoagung
+
+            </a>
+
+
+            <!-- TOMBOL MOBILE -->
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <!-- MENU NAVBAR -->
+
+            <div
+                class="collapse navbar-collapse"
+                id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+
+                    <!-- ================================= -->
+                    <!-- BERANDA DROPDOWN -->
+                    <!-- ================================= -->
+
+                    <li class="nav-item dropdown">
+
+                        <a
+                            class="nav-link dropdown-toggle"
+                            href="#"
+                            id="berandaDropdown"
+                            role="button"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false">
+
+                            Beranda
+
+                        </a>
+
+
+                        <ul
+                            class="dropdown-menu"
+                            aria-labelledby="berandaDropdown">
+
+                            <li>
+
+                                <a
+                                    class="dropdown-item"
+                                    href="index.html">
+
+                                    Beranda
+
+                                </a>
+
+                            </li>
+
+                            <li>
+
+                                <a
+                                    class="dropdown-item"
+                                    href="profil.html">
+
+                                    Profil
+
+                                </a>
+
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+
+                    <!-- ================================= -->
+                    <!-- PEMERINTAHAN -->
+                    <!-- ================================= -->
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="pemerintahan.html">
+
+                            Pemerintahan
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- ================================= -->
+                    <!-- POTENSI DROPDOWN -->
+                    <!-- ================================= -->
+
+                    <li class="nav-item dropdown">
+
+                        <a
+                            class="nav-link dropdown-toggle"
+                            href="potensi.html"
+                            id="potensiDropdown"
+                            role="button"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false">
+
+                            Potensi
+
+                        </a>
+
+
+                        <ul
+                            class="dropdown-menu"
+                            aria-labelledby="potensiDropdown">
+
+
+                            <li>
+
+                                <a
+                                    class="dropdown-item"
+                                    href="potensi.html">
+
+                                    Potensi
+
+                                </a>
+
+                            </li>
+
+
+                            <li>
+
+                                <a
+                                    class="dropdown-item"
+                                    href="agenda.html">
+
+                                    Agenda
+
+                                </a>
+
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+
+                    <!-- ================================= -->
+                    <!-- LAYANAN -->
+                    <!-- ================================= -->
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="layanan.html">
+
+                            Layanan
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- ================================= -->
+                    <!-- KONTAK AKTIF -->
+                    <!-- ================================= -->
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link active"
+                            aria-current="page"
+                            href="kontak.html">
+
+                            Kontak
+
+                        </a>
+
+                    </li>
+
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ========================================= -->
+    <!-- HERO -->
+    <!-- ========================================= -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <h1 class="display-4 fw-bold">
+
+                Hubungi Kami
+
+            </h1>
+
+            <p class="lead mb-0">
+
+                Pemerintah Desa Rejoagung<br>
+
+                Kecamatan Ngoro • Kabupaten Jombang
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================= -->
+    <!-- INFORMASI KONTAK -->
+    <!-- ========================================= -->
+
+    <section class="container py-5">
+
+        <h2 class="section-title text-center">
+
+            Informasi Kontak
+
+        </h2>
+
+
+        <div class="row g-4">
+
+
+            <!-- ================================= -->
+            <!-- KANTOR DESA -->
+            <!-- ================================= -->
+
+            <div class="col-lg-6">
+
+                <div class="card shadow p-4 h-100">
+
+
+                    <h2 class="text-success mb-4">
+
+                        Kantor Desa
+
+                    </h2>
+
+
+                    <!-- ALAMAT -->
+
+                    <div class="contact-item">
+
+                        <p>
+
+                            <strong>
+
+                                📍 Alamat
+
+                            </strong>
+
+                        </p>
+
+                        <p>
+
+                            Jl. Beringin No. 02
+                            Grenggeng
+                            Kode Pos 61473
+
+                        </p>
+
+                    </div>
+
+
+                    <hr>
+
+
+                    <!-- TELEPON -->
+
+                    <div class="contact-item">
+
+                        <p>
+
+                            <strong>
+
+                                ☎ Nomor Telepon / HP
+
+                            </strong>
+
+                        </p>
+
+                        <p>
+
+                            <a
+                                href="tel:085711245089"
+                                class="text-decoration-none text-dark">
+
+                                085711245089
+
+                            </a>
+
+                        </p>
+
+                    </div>
+
+
+                    <hr>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="contact-item">
+
+                        <p>
+
+                            <strong>
+
+                                📧 Gmail / Email
+
+                            </strong>
+
+                        </p>
+
+                        <p>
+
+                            <a
+                                href="mailto:desarejoagung1@gmail.com"
+                                class="text-decoration-none text-dark">
+
+                                desarejoagung1@gmail.com
+
+                            </a>
+
+                        </p>
+
+                    </div>
+
+
+                    <hr>
+
+
+                    <!-- JAM PELAYANAN -->
+
+                    <div class="contact-item">
+
+                        <p>
+
+                            <strong>
+
+                                🕘 Jam Pelayanan
+
+                            </strong>
+
+                        </p>
+
+
+                        <ul>
+
+                            <li>
+
+                                Senin - Kamis :
+                                08.00 - 15.00 WIB
+
+                            </li>
+
+                            <li>
+
+                                Jumat :
+                                08.00 - 11.30 WIB
+
+                            </li>
+
+                            <li>
+
+                                Sabtu & Minggu :
+                                Libur
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================================= -->
+            <!-- FORM KRITIK DAN SARAN -->
+            <!-- ================================= -->
+
+            <div class="col-lg-6">
+
+                <div class="card shadow p-4 h-100">
+
+
+                    <h2 class="text-success mb-4">
+
+                        Kritik dan Saran
+
+                    </h2>
+
+
+                    <!-- 
+                    PENTING:
+                    GANTI YOUR_FORM_ID DENGAN ID FORMSPREE
+                    -->
+
+
+                    <form
+                        action="https://formspree.io/f/YOUR_FORM_ID"
+                        method="POST">
+
+
+                        <!-- EMAIL TUJUAN -->
+
+                        <input
+                            type="hidden"
+                            name="_to"
+                            value="desarejoagung1@gmail.com">
+
+
+                        <!-- SUBJEK EMAIL -->
+
+                        <input
+                            type="hidden"
+                            name="_subject"
+                            value="Kritik dan Saran Website Desa Rejoagung">
+
+
+                        <!-- NAMA -->
+
+                        <div class="mb-3">
+
+                            <label
+                                for="nama"
+                                class="form-label">
+
+                                Nama
+
+                            </label>
+
+
+                            <input
+                                type="text"
+                                id="nama"
+                                name="nama"
+                                class="form-control"
+                                placeholder="Masukkan nama"
+                                required>
+
+                        </div>
+
+
+                        <!-- EMAIL -->
+
+                        <div class="mb-3">
+
+                            <label
+                                for="email"
+                                class="form-label">
+
+                                Email
+
+                            </label>
+
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                class="form-control"
+                                placeholder="Masukkan email"
+                                required>
+
+                        </div>
+
+
+                        <!-- PESAN -->
+
+                        <div class="mb-3">
+
+                            <label
+                                for="pesan"
+                                class="form-label">
+
+                                Kritik dan Saran
+
+                            </label>
+
+
+                            <textarea
+                                id="pesan"
+                                name="pesan"
+                                class="form-control"
+                                rows="6"
+                                placeholder="Tulis kritik dan saran Anda..."
+                                required></textarea>
+
+                        </div>
+
+
+                        <!-- TOMBOL KIRIM -->
+
+                        <button
+                            type="submit"
+                            class="btn btn-success w-100">
+
+                            Kirim Kritik dan Saran
+
+                        </button>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================= -->
+    <!-- GOOGLE MAPS -->
+    <!-- ========================================= -->
+
+    <section class="container pb-5">
+
+        <h2 class="section-title text-center">
+
+            Lokasi Desa
+
+        </h2>
+
+
+        <div class="ratio ratio-16x9 shadow">
+
+            <iframe
+                src="https://www.google.com/maps?q=Desa+Rejoagung+Ngoro+Jombang&output=embed"
+                allowfullscreen
+                loading="lazy">
+
+            </iframe>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================= -->
+    <!-- FOOTER -->
+    <!-- ========================================= -->
+
+    <footer class="text-center">
+
+        <div class="container">
+
+            <p class="mb-1">
+
+                © 2026 Website Desa Rejoagung
+
+            </p>
+
+
+            <small>
+
+                Kecamatan Ngoro • Kabupaten Jombang • Jawa Timur
+
+            </small>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ========================================= -->
+    <!-- TOMBOL KEMBALI KE ATAS -->
+    <!-- ========================================= -->
+
+    <button
+        id="backToTop"
+        title="Kembali ke atas">
+
+        ↑
+
+    </button>
+
+
+
+    <!-- ========================================= -->
+    <!-- BOOTSTRAP JS -->
+    <!-- ========================================= -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- ========================================= -->
+    <!-- MAIN JS -->
+    <!-- ========================================= -->
+
+    <script>
+
+        // Tombol kembali ke atas
+
+        const backToTop =
+            document.getElementById("backToTop");
+
+
+        window.addEventListener("scroll", function () {
+
+            if (window.scrollY > 300) {
+
+                backToTop.style.display = "block";
+
+            } else {
+
+                backToTop.style.display = "none";
+
+            }
+
+        });
+
+
+        backToTop.addEventListener("click", function () {
+
+            window.scrollTo({
+
+                top: 0,
+
+                behavior: "smooth"
+
+            });
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>
